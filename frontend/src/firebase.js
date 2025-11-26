@@ -1,5 +1,3 @@
-// firebase.js
-
 import { initializeApp } from "firebase/app";
 import { 
   getAuth, 
@@ -8,12 +6,12 @@ import {
 } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBmZ-6DlRRIavPX1l7Ji2StmD27el-t8TI",
-  authDomain: "recipeshare-9b244.firebaseapp.com",
-  projectId: "recipeshare-9b244",
-  storageBucket: "recipeshare-9b244.firebasestorage.app",
-  messagingSenderId: "658381977146",
-  appId: "1:658381977146:web:0dbc51e553f2e489b36703"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 // Initialize Firebase
